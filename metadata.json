@@ -1,0 +1,6 @@
+{
+  "name": "Alaa Collective",
+  "description": "عالم رقمي فاخر يجمع بين القراءة والإبداع والذكاء الاصطناعي مع الحارسة السحرية Amora.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
